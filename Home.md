@@ -4,6 +4,8 @@
 * Wearable battery powered platform
 * Real-time live data view
 * Data storage to flash memory for offline analyses
+***
+
 * Easy configuration
 
 ## DEVICES HOSTED IN THE VSM WATCH
@@ -22,4 +24,6 @@
 * Firmware Debug Board
 
 
+
+***
 
