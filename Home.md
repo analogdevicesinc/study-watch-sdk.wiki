@@ -6,3 +6,20 @@
 * Data storage to flash memory for offline analyses
 * Easy configuration
 
+## DEVICES HOSTED IN THE VSM WATCH
+* nRF52840
+* ADP5360
+* ADXL362
+* ADPD4100
+* AD8233
+* AD5940
+* AD7156
+
+## EVALUATION KIT CONTENTS
+* The VSM Watch
+* A Charging Cradle
+* A USB Type A to micro-USB cable
+* Firmware Debug Board
+
+
+
