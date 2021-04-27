@@ -17,3 +17,20 @@
 ### 3. How can the watch be shut down using the buttons?
 
 > From LCD Display, navigate to Settings page -> Power Off page, press Select button and then navigate to Yes or No for confirming. Press Select button once more.
+
+***
+## **Battery**
+
+### 1. How long the watch must be charged?
+
+> Before using the watch for the first time, it   must be charged for approximately 1 hour for the battery to get fully charged.
+
+## **NAND Flash**
+
+### 1. What is the maximum size allowed to store in NAND flash?
+> <p align="justify">
+> The NAND Flash has a storage capacity of 512MB. The maximum effective size for data files storage is 511MB. The initial 1MB is used for storing certain system level parameters and information. </p>
+
+### 2. How long can we log the data into flash?
+
+> The amount of time that data can be logged to flash depends on the application(s). The table below shows the time for few of the applications (assuming the battery is being charged).
