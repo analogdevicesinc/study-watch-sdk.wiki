@@ -1,6 +1,7 @@
 > ## **Watch Usage**
 
 ### 1. What are the steps to be followed when a connection failure to the watch is observed?
+
 The watch can be connected to a tool using either BLE or USB cable connection. 
 
 **BLE connection:**
