@@ -34,3 +34,15 @@
 ### 2. How long can we log the data into flash?
 
 > The amount of time that data can be logged to flash depends on the application(s). The table below shows the time for few of the applications (assuming the battery is being charged).
+
+> |  Application(s)/User-Case |  Time (hrs) |
+> |---|---|
+> |  Use-case1 (ADPD@500Hz, ADXL@50Hz, Temp@1Hz) |  18.83 |
+> |  Use-case2 (ADPD@100Hz, ADXL@50Hz, EDA@30Hz, Temp@1Hz) | 63.55  |
+> |  Use-case3 (ADPD@100Hz, ADXL@50Hz, ECG@250Hz, Temp@1Hz)  | 43.48  |
+> |  Use-case4 (PPG@50Hz, ADXL@50Hz, ECG@1000Hz, Temp@1Hz) | 22.86  |
+> |  Use-case5 (ADPD4k @100Hz from Slot F,G,H,I - 2   Channel Data) | 25.37  |
+> |  ADPD@50Hz – one slot and single channel | 135.31  |
+> |  ADPD@100Hz – one slot and single channel | 202.96  |
+> |  ECG@100Hz | 268.40  |
+> |  EDA@30Hz | 488 |
