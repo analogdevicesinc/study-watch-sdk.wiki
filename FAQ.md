@@ -4,6 +4,8 @@
 ### - [**NAND Flash**](#nand-flash)
 
 
+***
+
 ## **Watch Usage**
 
 ### 1. What are the steps to be followed when a connection failure to the watch is observed?
