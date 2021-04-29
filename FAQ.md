@@ -1,8 +1,20 @@
 ## Table of Contents
 ### - [**Watch Usage**](#watch-usage)
+  * [1. What are the steps to be followed when a connection failure to the watch is observed?](#1-what-are-the-steps-to-be-followed-when-a-connection-failure-to-the-watch-is-observed-)
+  * [2. If the log file is corrupted while streaming, then what should be done?](#2-if-the-log-file-is-corrupted-while-streaming--then-what-should-be-done-)
+  * [3. How can the watch be shut down using the buttons?](#3-how-can-the-watch-be-shut-down-using-the-buttons-)
 ### - [**Battery**](#battery)
+  * [1. How long the watch must be charged?](#1-how-long-the-watch-must-be-charged)
 ### - [**NAND Flash**](#nand-flash)
-
+  * [1. What is the maximum size allowed to store in NAND flash?](#1-what-is-the-maximum-size-allowed-to-store-in-nand-flash)
+  * [2. How long can we log the data into flash?](#2-how-long-can-we-log-the-data-into-flash)
+  * [3. What is the maximum number of files that can be stored on the NAND Flash?](#3-what-is-the-maximum-number-of-files-that-can-be-stored-on-the-nand-flash)
+  * [4. How are the filenames on the NAND flash created?](#4-how-are-the-filenames-on-the-nand-flash-created)
+  * [5. Can a log file be removed from a list of log files on the NAND Flash?](#5-can-a-log-file-be-removed-from-a-list-of-log-files-on-the-nand-flash)
+  * [6. How can the user inject a subject ID in the log?](#6-how-can-the-user-inject-a-subject-id-in-the-log)
+### - [**Sensor/Bio-Medical Applications**](#sensor-bio-medical-applications)
+* [A. Accelerometer (ADXL)](#a-accelerometer--adxl)
+  * [1. What is the measurement unit for accelerometer raw data (seen in Tools View) and the converter/multiplier to convert accelerometer raw data into unit m/s2 (9.8g)?](#1-what-is-the-measurement-unit-for-accelerometer-raw-data--seen-in-tools-view--and-the-converter-multiplier-to-convert-accelerometer-raw-data-into-unit-m-s2--98g)
 
 ***
 
