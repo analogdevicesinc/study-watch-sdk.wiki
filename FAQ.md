@@ -33,6 +33,8 @@
 
 > Before using the watch for the first time, it   must be charged for approximately 1 hour for the battery to get fully charged.
 
+***
+
 ## **NAND Flash**
 
 ### 1. What is the maximum size allowed to store in NAND flash?
@@ -53,4 +55,37 @@
 > |  ADPD@50Hz – one slot and single channel | 135.31  |
 > |  ADPD@100Hz – one slot and single channel | 202.96  |
 > |  ECG@100Hz | 268.40  |
-> |  EDA@30Hz | 488 |
+> |  EDA@30Hz | 488 | 
+
+### 3. What is the maximum number of files that can be stored on the NAND Flash?
+> <p align="justify">
+> The maximum number of files that can be stored on the NAND Flash is 63. This is irrespective of the space left on the NAND Flash. In case of Low touch, this limit includes the configuration file also, i.e 62 data files +  1 configuration file. </p> 
+
+### 4. How are the filenames on the NAND flash created?
+> <p align="justify">
+> The current file system uses 8.3 naming. This limits the length of the possible filename. File naming convention for NAND logging is: 31-12-2012 23:59:59 - MMDDTIME <2B2B4B>, we get new file named every 10 seconds. Unit value for seconds was neglected to get unique time values in hex within 4byte. </p>
+
+### 5. Can a log file be removed from a list of log files on the NAND Flash?
+> Single log file on the NAND Flash cannot be removed. Instead the NAND Flash can be formatted to remove all log files on it.
+
+### 6. How can the user inject a subject ID in the log?
+> <p align="justify">
+> There is a provision in tools in the logging panel for the user to enter a 16-character subject ID which will be prefixed with a fixed key ID. This can be found at the start of the CSV log. The user can differentiate a log among a set of logs using this unique ID. </p>
+
+***
+
+## **Sensor/Bio-Medical Applications**
+
+### A. Accelerometer (ADXL)
+### 1. What is the measurement unit for accelerometer raw data (seen in Tools View) and the converter/multiplier to convert accelerometer raw data into unit m/s2 (9.8g)?
+> <p align="justify">
+> The ADXL 362 gives results directly in ‘g’. It   has options to be configured in +/- 2g, +/- 4g or +/- 8g. And with the resolution and the value obtained from acceleration (say A) it can be converted to m/s2 as shown in table below, where value in m/s2 is obtained as (A *  Resolution *  9.8)
+
+> |  Range  |  Resolution  |Value in m/s2 |
+> |---|---|---|
+> |  +/-8g (Default on ADXL View) |  4mg/LSB | A * 0.004 *9.8 |
+> |  +/-4g |  2mg/LSB | A * 0.002 *9.8 |
+> |  +/-4g |  1mg/LSB | A * 0.001 *9.8 |
+
+
+
