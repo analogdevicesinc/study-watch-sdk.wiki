@@ -12,9 +12,9 @@
   * [4. How are the filenames on the NAND flash created?](#4-how-are-the-filenames-on-the-nand-flash-created)
   * [5. Can a log file be removed from a list of log files on the NAND Flash?](#5-can-a-log-file-be-removed-from-a-list-of-log-files-on-the-nand-flash)
   * [6. How can the user inject a subject ID in the log?](#6-how-can-the-user-inject-a-subject-id-in-the-log)
-### - [**Sensor/Bio-Medical Applications**](#sensor-bio-medical-applications)
-* [A. Accelerometer (ADXL)](#a-accelerometer--adxl)
-  * [1. What is the measurement unit for accelerometer raw data (seen in Tools View) and the converter/multiplier to convert accelerometer raw data into unit m/s2 (9.8g)?](#1-what-is-the-measurement-unit-for-accelerometer-raw-data--seen-in-tools-view--and-the-converter-multiplier-to-convert-accelerometer-raw-data-into-unit-m-s2--98g)
+### - [**Sensor and Bio-Medical Applications**](#sensor-and-bio-medical-applications)
+* [A. Accelerometer (ADXL)](#a-accelerometer-adxl)
+  * [1. What is the measurement unit for accelerometer raw data (seen in Tools View) and the converter/multiplier to convert accelerometer raw data into unit m/s2 (9.8g)?](#1-what-is-the-measurement-unit-for-accelerometer-raw-data--seen-in-tools-view--and-the-converter-multiplier-to-convert-accelerometer-raw-data-into-unit-m-s2-9.8g)
 
 ***
 
@@ -86,7 +86,7 @@
 
 ***
 
-## **Sensor/Bio-Medical Applications**
+## **Sensor And Bio-Medical Applications**
 
 ### A. Accelerometer (ADXL)
 ### 1. What is the measurement unit for accelerometer raw data (seen in Tools View) and the converter/multiplier to convert accelerometer raw data into unit m/s2 (9.8g)?
