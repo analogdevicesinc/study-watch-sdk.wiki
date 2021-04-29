@@ -15,7 +15,8 @@
 ### - [**Sensor and Bio-Medical Applications**](#sensor-and-bio-medical-applications)
 * [A. Accelerometer (ADXL)](#a-accelerometer-adxl)
   * [1. What is the measurement unit for accelerometer raw data (seen in Tools View) and the converter/multiplier to convert accelerometer raw data into unit m/s2 (9.8g)?](#1-what-is-the-measurement-unit-for-accelerometer-raw-data--seen-in-tools-view--and-the-converter-multiplier-to-convert-accelerometer-raw-data-into-unit-m-s2-9.8g)
-
+* [B. Photo Plethysmography](#b-photo-plethysmography)
+  * [1. How is the PPG and acceleration data synchronized?](#1-how-is-the-ppg-and-acceleration-data-synchronized)
 ***
 
 ## **Watch Usage**
@@ -99,5 +100,8 @@
 > |  +/-4g |  2mg/LSB | A * 0.002 *9.8 |
 > |  +/-4g |  1mg/LSB | A * 0.001 *9.8 |
 
+### B. Photo Plethysmography
 
-
+### 1. How is the PPG and acceleration data synchronized?
+> <p align="justify">
+> The PPG sensor (ADPD) and the acceleration sensor (ADXL) are synchronized by hardware on the PPG application. The PPG algorithm requires the same sampling frequency on both devices to perform properly under motion conditions. The ADPD and ADXL devices are configured to run in external sampling mode. The MCU triggers both the devices based on the ODR configured. Since the trigger pulses are generated from a single clock source, both are synchronized. ADPD and ADXL are also tested for synchronization when they are integer multiples of the source clock. ADPD has been tested at ODR values of 12.5,25,50,100,250,300,400,500 and 1000Hz.ADXL has been tested at ODR values of 12.5,25,50,100,200,400. </p>
