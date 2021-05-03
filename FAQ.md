@@ -1,8 +1,8 @@
 ## Table of Contents
 ### - [**Watch Usage**](#watch-usage)
-  * [1. What are the steps to be followed when a connection failure to the watch is observed?](#1-what-are-the-steps-to-be-followed-when-a-connection-failure-to-the-watch-is-observed-)
-  * [2. If the log file is corrupted while streaming, then what should be done?](#2-if-the-log-file-is-corrupted-while-streaming--then-what-should-be-done-)
-  * [3. How can the watch be shut down using the buttons?](#3-how-can-the-watch-be-shut-down-using-the-buttons-)
+  * [1. What are the steps to be followed when a connection failure to the watch is observed?](#1-what-are-the-steps-to-be-followed-when-a-connection-failure-to-the-watch-is-observed)
+  * [2. If the log file is corrupted while streaming, then what should be done?](#2-if-the-log-file-is-corrupted-while-streaming--then-what-should-be-done)
+  * [3. How can the watch be shut down using the buttons?](#3-how-can-the-watch-be-shut-down-using-the-buttons)
 ### - [**Battery**](#battery)
   * [1. How long the watch must be charged?](#1-how-long-the-watch-must-be-charged)
 ### - [**NAND Flash**](#nand-flash)
