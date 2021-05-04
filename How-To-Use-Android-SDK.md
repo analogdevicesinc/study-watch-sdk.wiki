@@ -20,4 +20,4 @@ The ADI Study Watch provides an object-oriented interface for interacting with A
 
 ## SDK Documentation
 
-SDK documentation is located at - [Documentation](https://analogdevicesinc.github.io/study-watch-sdk/android)
+Documentation is located at - [SDK Documentation](https://analogdevicesinc.github.io/study-watch-sdk/android)
