@@ -12,7 +12,7 @@ The ADI Study Watch provides an object-oriented interface for interacting with A
 
 > |  File Name |  Description |
 > |---|---|
-> |  [ad7156_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/ad7156_samples.py) |  Code implementation of quickstart and each function within the application. |
+> |  [ad7156_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/ad7156_samples.py) |  AD7156 is cap sensor used for touch detection. Code implementation of quickstart and each function within the application. |
 > |  [adpd_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/adpd_samples.py) |  Code implementation of quickstart and each function within the application. |
 > |  [adxl_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/adxl_samples.py) |  Code implementation of quickstart and each function within the application. |
 > |  [bcm_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/bcm_samples.py) |  Code implementation of quickstart and each function within the application. |
