@@ -10,13 +10,15 @@ The ADI Study Watch provides an object-oriented interface for interacting with A
 
 ## Sample Implementations
 
-* [ad7156_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/ad7156_samples.py) - Code implementation of quickstart and each function within the application. </p>
-* [adpd_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/adpd_samples.py) - Code implementation of quickstart and each function within the application. </p>
-* [adxl_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/adxl_samples.py) - Code implementation of quickstart and each function within the application. </p>
-* [bcm_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/bcm_samples.py) - Code implementation of quickstart and each function within the application. </p>
-* [ecg_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/ecg_samples.py) - Code implementation of quickstart and each function within the application. </p>
-* [eda_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/eda_samples.py) - Code implementation of quickstart and each function within the application. </p>
-* [fs_samples.py ](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/fs_samples.py) - Code implementation of quickstart and each function within the application. </p>
+> |  File Name |  Description |
+> |---|---|
+> |  [ad7156_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/ad7156_samples.py) |  Code implementation of quickstart and each function within the application. |
+> |  [adpd_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/adpd_samples.py) |  Code implementation of quickstart and each function within the application. |
+> |  [adxl_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/adxl_samples.py) |  Code implementation of quickstart and each function within the application. |
+> |  [bcm_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/bcm_samples.py) |  Code implementation of quickstart and each function within the application. |
+> |  [ecg_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/ecg_samples.py) |  Code implementation of quickstart and each function within the application. |
+> |  [eda_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/eda_samples.py) |  Code implementation of quickstart and each function within the application. |
+> |  [fs_samples.py ](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/fs_samples.py) |  Code implementation of quickstart and each function within the application. |
 
 
 
