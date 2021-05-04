@@ -1,4 +1,5 @@
-# Vital Signs Monitoring (VSM) Watch &nbsp;&nbsp;&nbsp; ![](https://assets.analog.com/images/en/ADI_Logo_AWP.png) 
+![](https://assets.analog.com/images/en/ADI_Logo_AWP.png) 
+# Vital Signs Monitoring (VSM) Watch
 ### FEATURES
 * Vital signs monitoring platform
 * Wearable battery powered platform
