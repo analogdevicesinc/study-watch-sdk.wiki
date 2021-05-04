@@ -23,11 +23,11 @@ The ADI Study Watch provides an object-oriented interface for interacting with A
 > |  [multi_stream_example1.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/multi_stream_example1.py) |  Code implementation of ECG + every wavelength (Green/Red/IR/Blue) of the optical sensor on slots F,G,H,I + Accelerometer + Temperature. |
 > |  [multi_stream_example2.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/multi_stream_example2.py) | Code implementation of Impedance(EDA) + every wavelength (Green/Red/IR/Blue)  of the optical sensor on slots F,G,H,I + Accelerometer + Temperature. It also helps to format the EDA data to provide magnitude/phase of impedance and admittance. |
 > |  [pedometer_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Shows the starting/stopping/subscribing to the step counting/pedometer application using the ADXL362 data. |
-> |  [plot.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Demonstrates how to plot and view ADXL stream data. |
-> |  [pm_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Guide on all the system level functions such as setting the date/time, read chip IDs, system reset etc. |
-> |  [ppg_samples.py ](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Demonstrates the starting/stopping/configuring of heart rate measurement application. |
-> |  [sqi_sample.py ](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Demonstrates the streaming/subscribing and stopping/unsubscribing of the PPG Signal Quality Index algorithm. |
-> |  [temperature_samples.py  ](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Demonstrates the starting/stopping of temperature measurement application. |
+> |  [plot.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/plot.py) |  Demonstrates how to plot and view ADXL stream data. |
+> |  [pm_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pm_samples.py) |  Guide on all the system level functions such as setting the date/time, read chip IDs, system reset etc. |
+> |  [ppg_samples.py ](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/ppg_samples.py) |  Demonstrates the starting/stopping/configuring of heart rate measurement application. |
+> |  [sqi_sample.py ](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/sqi_sample.py) |  Demonstrates the streaming/subscribing and stopping/unsubscribing of the PPG Signal Quality Index algorithm. |
+> |  [temperature_samples.py  ](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/temperature_samples.py) |  Demonstrates the starting/stopping of temperature measurement application. |
 
 ## SDK Documentation
 
