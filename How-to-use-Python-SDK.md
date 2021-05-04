@@ -12,21 +12,22 @@ The ADI Study Watch provides an object-oriented interface for interacting with A
 
 > |  File Name |  Description |
 > |---|---|
-> |  [ad7156_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/ad7156_samples.py) |  AD7156 is cap sensor used for touch detection. Code implementation of quickstart and each function within the application. |
-> |  [adpd_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/adpd_samples.py) |  Code implementation of quickstart and each function within the application. |
-> |  [adxl_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/adxl_samples.py) |  Code implementation of quickstart and each function within the application. |
-> |  [bcm_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/bcm_samples.py) |  Code implementation of quickstart and each function within the application. |
-> |  [ecg_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/ecg_samples.py) |  Code implementation of quickstart and each function within the application. |
-> |  [eda_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/eda_samples.py) |  Code implementation of quickstart and each function within the application. |
-> |  [fs_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/fs_samples.py) |  Code implementation of quickstart and each function within the application. |
-> |  [log.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/log.py) |  Code implementation of - How to log streaming data in the watch. |
-> |  [multi_stream_example1.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/multi_stream_example1.py) |  Code implementation of ECG + every wavelength of the optical sensor (F,G,H,I) + Accelerometer + Temperature. |
-> |  [multi_stream_example2.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/multi_stream_example2.py) |  Code implementation of Impedance + every wavelength of the optical sensor (F,G,H,I) + Accelerometer + Temperature. |
-> |  [pedometer_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Code implementation of quickstart and each function within the application. |
-> |  [pm_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Code implementation of quickstart and each function within the application. |
-> |  [ppg_samples.py ](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Code implementation of quickstart and each function within the application. |
-> |  [sqi_sample.py ](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Code implementation of quickstart and each function within the application. |
-> |  [temperature_samples.py  ](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Code implementation of quickstart and each function within the application. |
+> |  [ad7156_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/ad7156_samples.py) |  Demonstrates the register read of AD7156 – cap sensor for touch as well as loading the configuration; It also shows how to write/read/erase device configuration block of the sensor. |
+> |  [adpd_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/adpd_samples.py) |  Shows how the optical sensor ADPD4100 can be started for streaming and then stopped. It also highlights the various commands supported for the sensor. |
+> |  [adxl_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/adxl_samples.py) |  Shows how the 3-axis accelerometer ADXL362 can be started for streaming and then stopped. It also highlights the various commands supported for the sensor. |
+> |  [bcm_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/bcm_samples.py) |  Guide for starting and stopping of Body Composition Measurement application using AD5940 AFE. |
+> |  [ecg_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/ecg_samples.py) |  Guide for starting and stopping of ECG stream application using AD8233/AD5940 AFE. |
+> |  [eda_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/eda_samples.py) |  Guide for starting and stopping of EDA stream using AD5940 AFE. |
+> |  [fs_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/fs_samples.py) |  Walks through the various functions supported by the file system on study watch. |
+> |  [log.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/log.py) |  Steps to start/stop data logging to the NAND Flash and to download the logged data to PC. |
+> |  [multi_stream_example1.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/multi_stream_example1.py) |  Code implementation of ECG + every wavelength (Green/Red/IR/Blue) of the optical sensor on slots F,G,H,I + Accelerometer + Temperature. |
+> |  [multi_stream_example2.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/multi_stream_example2.py) | Code implementation of Impedance(EDA) + every wavelength (Green/Red/IR/Blue)  of the optical sensor on slots F,G,H,I + Accelerometer + Temperature. It also helps to format the EDA data to provide magnitude/phase of impedance and admittance. |
+> |  [pedometer_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Shows the starting/stopping/subscribing to the step counting/pedometer application using the ADXL362 data. |
+> |  [plot.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Demonstrates how to plot and view ADXL stream data. |
+> |  [pm_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Guide on all the system level functions such as setting the date/time, read chip IDs, system reset etc. |
+> |  [ppg_samples.py ](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Demonstrates the starting/stopping/configuring of heart rate measurement application. |
+> |  [sqi_sample.py ](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Demonstrates the streaming/subscribing and stopping/unsubscribing of the PPG Signal Quality Index algorithm. |
+> |  [temperature_samples.py  ](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Demonstrates the starting/stopping of temperature measurement application. |
 
 ## SDK Documentation
 
