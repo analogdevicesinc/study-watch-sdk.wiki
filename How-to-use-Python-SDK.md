@@ -23,6 +23,10 @@ The ADI Study Watch provides an object-oriented interface for interacting with A
 > |  [multi_stream_example1.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/multi_stream_example1.py) |  Code implementation of ECG + every wavelength of the optical sensor (F,G,H,I) + Accelerometer + Temperature. |
 > |  [multi_stream_example2.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/multi_stream_example2.py) |  Code implementation of Impedance + every wavelength of the optical sensor (F,G,H,I) + Accelerometer + Temperature. |
 > |  [pedometer_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Code implementation of quickstart and each function within the application. |
+> |  [pm_samples.py](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Code implementation of quickstart and each function within the application. |
+> |  [ppg_samples.py ](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Code implementation of quickstart and each function within the application. |
+> |  [sqi_sample.py ](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Code implementation of quickstart and each function within the application. |
+> |  [temperature_samples.py  ](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/python/samples/pedometer_samples.py) |  Code implementation of quickstart and each function within the application. |
 
 ## SDK Documentation
 
