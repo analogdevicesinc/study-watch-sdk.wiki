@@ -395,3 +395,103 @@ Table 10. Memory Capacity (in Hours) for Different Use Cases
 |  PPG + Impedance | 63 |
 |  PPG + ECG | 43 |
 |  PPG – All LEDs | 23 |
+
+### 6. SCHEMATIC, LAYOUT AND BLOCK DIAGRAM
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure12.MicrocontrollerConnections.png) </p>
+_Figure 12. Microcontroller connection_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure13.MemoryandButtons.png) </p>
+_Figure 13. Memory and Buttons_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure14.LevelShifter%2BDisplayConnections.png) </p>
+_Figure 14. Level Shifter + Display Connections_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure15.ECGCircuitry.png) </p>
+_Figure 15. ECG Circuitry_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure16.AD5940Circuitry%2BConnectiontoOpticalBoard.png) </p>
+_Figure 16. AD5940 Circuitry + Connection to Optical Board_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure17.PMICCircuitry.png) </p>
+_Figure 17. PMIC Circuitry_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure18.USBConnection%2BTestPoints.png) </p>
+_Figure 18. USB Connection + Test Points_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure19.VoltageRegulation.png) </p>
+_Figure 19. Voltage Regulation_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure20.AccelerometerandCapacitiveTouchCIrcuits.png) </p>
+_Figure 20. Accelerometer and Capacitive Touch Circuits_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure21.DebugSwitch(Communication%2BFWProgramming).png) </p>
+_Figure 21. Debug Switch (Communication + FW Programming)_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure22.OpticalBoardCircuitry.png) </p>
+_Figure 22. Optical Board Circuitry_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure23.LEDConnections.png) </p>
+_Figure 23. LED Connections_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure24.ElectrodeConnectionsforADPD4100.png) </p>
+_Figure 21. Debug Switch (Communication + FW Programming)_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure25.DebugBoardSchematic.png) </p>
+_Figure 21. Debug Switch (Communication + FW Programming)_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure26.DebugBoardConnectorPinout.png) </p>
+_Figure 21. Debug Switch (Communication + FW Programming)_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure27.MainPCBLayoutTopView.png) </p>
+_Figure 21. Debug Switch (Communication + FW Programming)_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure28.MainPCBLayoutBottomView.png) </p>
+_Figure 21. Debug Switch (Communication + FW Programming)_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure29.OpticalHRPCBLayoutTopView.png) </p>
+_Figure 21. Debug Switch (Communication + FW Programming)_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure30.OpticalHRPCBLayoutBottomView.png) </p>
+_Figure 21. Debug Switch (Communication + FW Programming)_</p>
+
+&nbsp;</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure31.DebugPCBLayoutTopView.png) </p>
+_Figure 21. Debug Switch (Communication + FW Programming)_</p>
