@@ -152,6 +152,6 @@ _Table 3. Button Usage in Bootloader_
 **DISPLAY INDICATORS**
 
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/DI1.HomeScreen.png) </p>
-![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/DI1.Power%20On.png) </p>
-![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/DI1.Restart.png) </p>
-![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/DI1.Setting.png) </p>
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/DI1.Power_On_updated.png) </p>
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/DI1.Restart_updated.png) </p>
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/DI1.Setting_updated.png) </p>
