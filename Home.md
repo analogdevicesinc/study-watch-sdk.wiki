@@ -153,14 +153,50 @@ _Table 3. Button Usage in Bootloader_
 **DISPLAY INDICATORS**
 
 ![](https://github.com/ArrowElectronics/Vital-Signs-Monitoring/raw/main/Wiki/Images/W1StartingUp.png) </p>
+_Starting Up_</p>
+
+&nbsp;</p>
+
 ![](https://github.com/ArrowElectronics/Vital-Signs-Monitoring/raw/main/Wiki/Images/W2RestartfromAnyPage.png) </p>
+_Restart from any Page_</p>
+
+&nbsp;</p>
+
 ![](https://github.com/ArrowElectronics/Vital-Signs-Monitoring/raw/main/Wiki/Images/W3FirmwareUpgrade.png) </p>
+_Firmware Upgrade Page_</p>
+
+&nbsp;</p>
+
 ![](https://github.com/ArrowElectronics/Vital-Signs-Monitoring/raw/main/Wiki/Images/W3MainPageInterface.png) </p>
+_Main Page Interface_</p>
+
+&nbsp;</p>
+
 ![](https://github.com/ArrowElectronics/Vital-Signs-Monitoring/raw/main/Wiki/Images/W4HeartRatePage.png) </p>
+_Heart Rate Page_</p>
+
+&nbsp;</p>
+
 ![](https://github.com/ArrowElectronics/Vital-Signs-Monitoring/raw/main/Wiki/Images/W5WaveformPage.png) </p>
+_Waveform Page_</p>
+
+&nbsp;</p>
+
 ![](https://github.com/ArrowElectronics/Vital-Signs-Monitoring/raw/main/Wiki/Images/W6LowTouchPage.png) </p>
+_Low Touch Page_</p>
+
+&nbsp;</p>
+
 ![](https://github.com/ArrowElectronics/Vital-Signs-Monitoring/raw/main/Wiki/Images/W7SettingsPage.png) </p>
+_Settings Page_</p>
+
+&nbsp;</p>
+
 ![](https://github.com/ArrowElectronics/Vital-Signs-Monitoring/raw/main/Wiki/Images/W3AboutPage.png) </p>
+_About Page_</p>
+
+&nbsp;</p>
+
 
 **SOFTWARE TOOLS**
 
