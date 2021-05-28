@@ -138,7 +138,7 @@ _Table 2. Button Usage in Watch App_
 |  Navigate button Long press | call soft reset of watch app | 3 |
 |  Action + Navigate button Long press | enter Bootloader | 3 |
 |  Navigate button Long press when Watch is powered down | Watch wakes up | 1 |
-</p>
+
 _Table 3. Button Usage in Bootloader_
 |  Button Combination | Button Actions | Button Press Timings (sec) |
 |---|---|---|
@@ -148,3 +148,8 @@ _Table 3. Button Usage in Bootloader_
 |  Navigate button Long press | Enter Watch app | 7 |
 |  Action + Navigate button Long press | Enter Watch app | 7 |
 |  Action button Short press | No action | - |
+
+**DISPLAY INDICATORS**
+
+
+
