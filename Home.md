@@ -119,9 +119,10 @@ The watch is IP68 rated. Despite this rating, please exercise caution if showeri
 **BLUETOOTH USB PC DONGLE (NRF52840)**
 
 The VSM Watch platform leverages an off-the-shelf Nordic BLE dongle for communicating wirelessly with a PC. The nRF52840 is available for purchase separately through multiple online vendors. Custom FW for this dongle can be found at [https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle.](https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle.)
-</p>
+
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure10.BLEUSBPCDongle(nRF52840).jpg) </p>
-_Figure 10. BLE USB PC Dongle (nRF52840)_</p>
+_Figure 10. BLE USB PC Dongle (nRF52840)_
+</p>
 
 **BUTTONS**
 
@@ -194,3 +195,20 @@ _Table 4. Electrical Connections to the ADPD4100 LED Current Sinks_
 |  LED4A | Blue | 470 nm | 1 |
 
 For more details on how to configure various slots of ADPD4100 and other configuration information check ADPD4100 datasheet from below link [https://www.analog.com/media/en/technical-documentation/data-sheets/adpd4100-4101.pdf](https://www.analog.com/media/en/technical-documentation/data-sheets/adpd4100-4101.pdf)
+
+
+**MOTION AND ACTIVITY - ADXL362**
+<p align="justify">
+Motion is sensed by the ADXL362, an ultra-low power, 3-axis, ±2 g/±4 g/±8 g digital output high resolution (1 mg/LSB) accelerometer. Its power consumption is 1.8 µA at 100 samples per second (SPS) and 3.0 µA at 400 SPS, while its motion activated wake-up mode only requires 270 nA.
+A pedometer algorithm is embedded for evaluation that can be enabled in Wavetool.
+Check ADXL362 datasheet for more details on various configuration options available for this part [https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL362.pdf.](https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL362.pdf.)
+
+**ELECTROCARDIOGRAPHY - AD8233**
+
+The AD8233 is a 50 µA 2.0 mm × 1.7 mm WLCSP low noise single lead analog output biopotential front end. 
+
+Integrated ECG Electrodes
+
+The  AD8233 is connected to the electrodes hosted in the top and bottom surfaces of the watch. The two electrodes on the top of the watch are connected to IN− pin and RLD pin, while the two electrodes on the bottom of the watch are shorted together (temporarily while this measurement is active) and connected to the IN+ input. 
+The quality of the contact of the bottom electrodes has a dramatic effect on the output waveform. Dry, hairy skin poses a challenge for this measurement until moisture accumulates between the skin and the electrodes. This usually happens a few minutes after the user puts on the device. Accumulated moisture decreases the contact impedance and, therefore, the quality of the output waveform improves.
+The configuration of this signal chain is similar to an ambulatory ECG device (Holter monitor).
