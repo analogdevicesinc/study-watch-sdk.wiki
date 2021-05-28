@@ -459,39 +459,39 @@ _Figure 23. LED Connections_</p>
 &nbsp;</p>
 
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure24.ElectrodeConnectionsforADPD4100.png) </p>
-_Figure 21. Debug Switch (Communication + FW Programming)_</p>
+_Figure 24. Electrode Connections for ADPD4100_</p>
 
 &nbsp;</p>
 
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure25.DebugBoardSchematic.png) </p>
-_Figure 21. Debug Switch (Communication + FW Programming)_</p>
+_Figure 25. Debug Board Schematic_</p>
 
 &nbsp;</p>
 
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure26.DebugBoardConnectorPinout.png) </p>
-_Figure 21. Debug Switch (Communication + FW Programming)_</p>
+_Figure 26. Debug Board Connector Pinout_</p>
 
 &nbsp;</p>
 
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure27.MainPCBLayoutTopView.png) </p>
-_Figure 21. Debug Switch (Communication + FW Programming)_</p>
+_Figure 27. Main PCB Layout Top View_</p>
 
 &nbsp;</p>
 
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure28.MainPCBLayoutBottomView.png) </p>
-_Figure 21. Debug Switch (Communication + FW Programming)_</p>
+_Figure 28. Main PCB Layout Bottom View_</p>
 
 &nbsp;</p>
 
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure29.OpticalHRPCBLayoutTopView.png) </p>
-_Figure 21. Debug Switch (Communication + FW Programming)_</p>
+_Figure 29. Optical/HR PCB Layout Top View_</p>
 
 &nbsp;</p>
 
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure30.OpticalHRPCBLayoutBottomView.png) </p>
-_Figure 21. Debug Switch (Communication + FW Programming)_</p>
+_Figure 30. Optical/HR PCB Layout Bottom View_</p>
 
 &nbsp;</p>
 
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure31.DebugPCBLayoutTopView.png) </p>
-_Figure 21. Debug Switch (Communication + FW Programming)_</p>
+_Figure 31. Debug PCB Layout Top View_</p>
