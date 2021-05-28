@@ -8,13 +8,13 @@
 * Easy configuration
 
 ### DEVICES HOSTED IN THE VSM WATCH
-* nRF52840
-* ADP5360
-* ADXL362
-* ADPD4100
-* AD8233
-* AD5940
-* AD7156
+* [nRF52840](https://www.nordicsemi.com/Products/Low-power-short-range-wireless/nRF52840)
+* [ADP5360](https://www.analog.com/en/products/adp5360.html)
+* [ADXL362](https://www.analog.com/en/products/adxl362.html)
+* [ADPD4100](https://www.analog.com/en/products/adpd4100.html)
+* [AD8233](https://www.analog.com/en/products/ad8233.html)
+* [AD5940](https://www.analog.com/en/products/AD5940.html)
+* [AD7156](https://www.analog.com/en/products/AD7156.html)
 
 ### EVALUATION KIT CONTENTS
 * The VSM Watch
@@ -23,7 +23,7 @@
 * Firmware Debug Board
 
 ### SOFTWARE NEEDED
-* VSM WaveTool
+* [VSM WaveTool](https://www.analog.com/media/en/evaluation-boards-kits/evaluation-software/adi_applications-wavetool.exe)
 
 ### GENERAL DESCRIPTION
 <p align="justify">
@@ -49,11 +49,17 @@ This device is provided for evaluation and development purposes only. It is not 
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure1.OverviewofADIVSMWatchPlatform.png) </p>
 _Figure 1. Overview of ADI VSM Watch Platform_</p>
 
+&nbsp;</p>
+
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure2.VSMWatchExpandedView.png) </p>
 _Figure 2. VSM Watch Expanded View_</p>
 
+&nbsp;</p>
+
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure3.ConnectionsandButtons%E2%80%93TopofWatch.png) </p>
 _Figure 3. Connections and Buttons – Top of Watch_</p>
+
+
 
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure3.ConnectionsandButtons%E2%80%93TopofWatch.png) </p>
 _Figure 3. Connections and Buttons – Top of Watch_</p>
