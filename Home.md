@@ -73,3 +73,35 @@ _Figure 7: Firmware Debug Board_</p>
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure8.SimplifiedElectricalBlockDiagram.png) </p>
 _Figure 8. Simplified Electrical Block Diagram_</p>
 
+### EVALUATION PLATFORM
+**OVERVIEW**
+<p align="justify">
+The VSM Watch is a modular development, demonstration, and data collection platform for high performance vital signs monitoring applications based on Analog Devices analog front ends and sensors.
+The platform optimized electrical and mechanical design hosts all the required circuits to sense, condition, digitize, process, store, and wirelessly transmit real-time, vital sign related data. This platform does the following:
+
+* Minimizes the risks associated with a new electronic design.
+* Minimizes the time to market for a new final product.
+* Facilitates the evaluation of a wide range of Analog Devices solutions in a single battery-powered wearable ecosystem.
+* Highlights and addresses the challenges associated with a wearable device.
+* Allows the developer to focus on other added value tasks such as algorithm development and the overall firmware for engineering and scientific research and validation.
+
+This platform is NOT intended to do the following:
+* Act as the final product for a specific application
+* Demonstrate an application specific optimized design. Trade-offs have been made to allow platform flexibility.
+
+The evaluation platform kit contains the following items:
+
+* The VSM platform (the watch)
+* Charging Cradle
+* A USB Type A to micro-USB cable
+* Firmware Debug Board
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure9.BoxContents.png) </p>
+_Figure 9. Box Contents_</p>
+
+The USB cable is used for the following purposes:
+
+1. Recharge the battery via the charging cradle (connecting the watch to a PC or wall adaptor)
+2. Upgrade the platform firmware (using the software tools provided and as explained in the Firmware Upgrade section)
+3. Download data stored in the internal flash memory for offline data analyses or other purposes. Only use the watch with the USB cable provided.
+Only use the watch with the USB cable provided.
