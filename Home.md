@@ -261,3 +261,36 @@ _Table 8. Electrical Specifications of the Signal Chain That Measures Skin Tempe
 |---|---|
 |  Temperature Range | −30°C to +50°C |
 |  Resolution at 25°C | TBD |
+
+### 3. USE CASES
+
+Basic modes of operation have been designed for the VSM Watch that are selectable by supplied Device Configuration Files:
+
+* High Performance PPG
+* Synchronized PGG with EDA
+* Synchronized PPG with ECG spot-check
+* High Performance ECG spot-check
+* Multi-wavelength PPG
+* Future Use Cases will continue to be developed.
+
+<p align="justify">
+These modes of operation are intended to demonstrate the different types of configurations that are possible with the VSM Watch but are not specific to an end-application. The high configurability of the VSM Watch allows for the possibility to program a configuration that cannot be supported by the existing hardware, software, and firmware. Users can load these Use Cases as a known-good starting to point to explore measurements of interest before modifying the platform for their specific purpose.
+
+Please refer to the Software User Guide for details on how to evaluate and modify these Use Cases in Wavetool. </p>
+
+_Table 9. Use Case Table_
+
+|  Use Case | PPG | Motion | Impedance | ECG | Temp. |
+|---|---|---|---|---|---|
+|  Shipment Mode | Off | Off | Off | Off | Off |
+|  Hibernate | Off | Off | Off | Off | Off |
+|  PPG – High Performance (1 LED) | 500 SPS | 50 SPS | - | - | 1 SPS |
+|  ECG – High Performance | 50 SPS | 50 SPS | - | 1000 SPS | 1 SPS |
+|  PPG + Impedance (1 LED) | 100 SPS | 50 SPS | 30 SPS | - | 1 SPS |
+|  PPG + ECG (1 LED) | 100 SPS | 50 SPS	 | - | 250 SPS | 1 SPS |
+|  PPG – All LEDs | 100 SPS | 50 SPS | - | - | 1 SPS |
+
+<p align="justify">
+All Use Cases are designed to allow for automatic logging to the onboard NAND Flash when the watch detects that it is being worn based on its capacitive sensor. Logging in progress indicator on the watch display (as shown in the figure below) is seen only when this feature is used to indicate active logging and percent of memory used. </p>
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure11.NandFlashloggingindicatorwithmemoryusedinpercent.png) </p>
+_Figure 11. Nand Flash logging indicator with memory used in percent_</p>
