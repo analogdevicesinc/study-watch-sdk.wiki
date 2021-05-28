@@ -292,5 +292,44 @@ _Table 9. Use Case Table_
 
 <p align="justify">
 All Use Cases are designed to allow for automatic logging to the onboard NAND Flash when the watch detects that it is being worn based on its capacitive sensor. Logging in progress indicator on the watch display (as shown in the figure below) is seen only when this feature is used to indicate active logging and percent of memory used. </p>
+
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure11.NandFlashloggingindicatorwithmemoryusedinpercent.png) </p>
 _Figure 11. Nand Flash logging indicator with memory used in percent_</p>
+
+_Table 10. Default ADPD4100 Configuration for each Use Case:_
+
+|  Use Case | Sampling Rate | TIA Gain | CH1/CH2 | Pulse width | Slot/Wavelength | Number of Pulses |
+|---|---|---|---|---|---|---|
+|  PPG – High Performance (1 LED) | 500 SPS | 50/50 | 2 | F/530 | 64 |
+|  ECG – High Performance | 50 SPS | 50/50 | 2 | F/530 | 64 |
+|  PPG + Impedance (1 LED) | 100 SPS | 50/50 | 2 | F/530 | 64 |
+|  PPG + ECG (1 LED) | 100 SPS | 50/50 | 2 | F/530 | 64 |
+|  PPG – All LEDs | 100 SPS | 50/50 | 2 | F/530, G/660, H/850, I/470 | 64 |
+
+_Table 11. Default ADXL362 configuration for each Use Case:_
+
+|  Use Case | Sampling Rate | Measurement Range |
+|---|---|---|
+|  PPG – High Performance (1 LED) | 50 SPS | 8g |
+|  ECG – High Performance | 50 SPS | 8g |
+|  PPG + Impedance (1 LED) | 50 SPS | 8g |
+|  PPG + ECG (1 LED) | 50 SPS | 8g |
+|  PPG – All LEDs | 50 SPS | 8g |
+
+_Table 12. Default AD5940 Configuration for each Use Case:_
+
+|  Use Case | Sampling Rate | TIA Gain |
+|  PPG – High Performance (1 LED) | NA | - |
+|  ECG – High Performance | 1000 SPS | - |
+|  PPG + Impedance (1 LED) | 30 SPS | - |
+|  PPG + ECG (1 LED) | 250 SPS | - |
+|  PPG – All LEDs | NA | - |
+
+_Table 13. Default AD8233 Configuration for each Use Case:_
+
+|  Use Case | AC/DC coupling | FR mode | Gain |
+|  PPG – High Performance (1 LED) | NA | NA | NA |
+|  ECG – High Performance | DC Coupling | On | 150k |
+|  PPG + Impedance (1 LED) | NA | NA | NA |
+|  PPG + ECG (1 LED) | DC Coupling | On | 150k |
+|  PPG – All LEDs | NA | NA | NA |
