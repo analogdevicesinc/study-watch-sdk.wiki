@@ -96,8 +96,9 @@ The evaluation platform kit contains the following items:
 * A USB Type A to micro-USB cable
 * Firmware Debug Board
 
-![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure9.BoxContents.png) </p>
-_Figure 9. Box Contents_</p>
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure9.BoxContents.png)
+_Figure 9. Box Contents_
+</p>
 
 The USB cable is used for the following purposes:
 
