@@ -45,12 +45,31 @@ This device is provided for evaluation and development purposes only. It is not 
 ### TABLE OF CONTENTS
 
 ### EVALUATION PLATFORM OVERVIEW
-<p align="center">
+
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure1.OverviewofADIVSMWatchPlatform.png) </p>
-_Figure 1. Overview of ADI VSM Watch Platform_
+_Figure 1. Overview of ADI VSM Watch Platform_</p>
 
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure2.VSMWatchExpandedView.png) </p>
-_Figure 2. VSM Watch Expanded View_
+_Figure 2. VSM Watch Expanded View_</p>
 
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure3.ConnectionsandButtons%E2%80%93TopofWatch.png) </p>
-_Figure 3. Connections and Buttons – Top of Watch_
+_Figure 3. Connections and Buttons – Top of Watch_</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure3.ConnectionsandButtons%E2%80%93TopofWatch.png) </p>
+_Figure 3. Connections and Buttons – Top of Watch_</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure4.ConnectionsandButtons%E2%80%93BottomofWatch.png) </p>
+_Figure 4. Connections and Buttons – Bottom of Watch_</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure5.ConnectionsandButtons-Sides.png) </p>
+_Figure 5. Connections and Buttons - Sides_</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure6.ChargingCradle.png) </p>
+_Figure 6. Charging Cradle_</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure7.FirmwareDebugBoard.png) </p>
+_Figure 7: Firmware Debug Board_</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure8.SimplifiedElectricalBlockDiagram.png) </p>
+_Figure 8. Simplified Electrical Block Diagram_</p>
+
