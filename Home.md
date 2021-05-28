@@ -200,7 +200,7 @@ For more details on how to configure various slots of ADPD4100 and other configu
 **MOTION AND ACTIVITY - ADXL362**
 <p align="justify">
 Motion is sensed by the ADXL362, an ultra-low power, 3-axis, ±2 g/±4 g/±8 g digital output high resolution (1 mg/LSB) accelerometer. Its power consumption is 1.8 µA at 100 samples per second (SPS) and 3.0 µA at 400 SPS, while its motion activated wake-up mode only requires 270 nA.
-A pedometer algorithm is embedded for evaluation that can be enabled in Wavetool.
+A pedometer algorithm is embedded for evaluation that can be enabled in Wavetool. </p>
 Check ADXL362 datasheet for more details on various configuration options available for this part [https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL362.pdf.](https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL362.pdf.)
 
 **ELECTROCARDIOGRAPHY - AD8233**
@@ -208,7 +208,56 @@ Check ADXL362 datasheet for more details on various configuration options availa
 The AD8233 is a 50 µA 2.0 mm × 1.7 mm WLCSP low noise single lead analog output biopotential front end. 
 
 Integrated ECG Electrodes
-
+<p align="justify">
 The  AD8233 is connected to the electrodes hosted in the top and bottom surfaces of the watch. The two electrodes on the top of the watch are connected to IN− pin and RLD pin, while the two electrodes on the bottom of the watch are shorted together (temporarily while this measurement is active) and connected to the IN+ input. 
 The quality of the contact of the bottom electrodes has a dramatic effect on the output waveform. Dry, hairy skin poses a challenge for this measurement until moisture accumulates between the skin and the electrodes. This usually happens a few minutes after the user puts on the device. Accumulated moisture decreases the contact impedance and, therefore, the quality of the output waveform improves.
-The configuration of this signal chain is similar to an ambulatory ECG device (Holter monitor).
+The configuration of this signal chain is similar to an ambulatory ECG device (Holter monitor). </p>
+
+_Table 5. Electrical Specifications of the ECG Signal Chain_
+
+|  Specification | Value (Type) | Unit |
+|---|---|---|
+|  Passing Bandwidth | 0.4 to 42 | Hz |
+|  High-Pass Filter | First Order | N/A |
+|  Low-Pass Filter | Second order (quality factor = 0.671) | N/A |
+|  AD8233 Gain | 151 | V/V |
+|  ADC Resolution | 16 | bits |
+|  Noise RTI | TBD | µV p-p |
+|  Sampling Rate | 50 to 1000 | SPS |
+
+*N/A means not applicable.
+Check AD8233 datasheet for more details of the part [https://www.analog.com/media/en/technical-documentation/data-sheets/ad8233.pdf](https://www.analog.com/media/en/technical-documentation/data-sheets/ad8233.pdf).
+
+External ECG Cables
+
+The charging cradle provides a secondary micro-USB connection to be used with external wired electrodes.
+
+**BIO-IMPEDANCE – AD5940**
+<p align="justify">
+Impedance is measured using the AD5940 Impedance AFE. Proper electrical contact between these two electrodes and the skin is critical for accurate and reliable long-term measurement. Adequate tightness of the watch strap helps achieve a proper contact and wearing the watch beside (but not on top of) the lunar styloid process (the protruding wrist bone) also helps ensure a reliable and high-quality measurement.
+Note that these two electrodes are also used by the ECG measurement, which temporarily shorts them together. Therefore, the impedance measurement is not valid while the ECG measurement is ongoing.</p>
+
+_Table 7. Electrical Specifications of the AD5940_
+
+|  Specification | Value (Type) | Unit |
+|---|---|---|
+|  Conductivity Range | 0.2 to 20 | µS (3%) |
+|  Accuracy at 0.2 µs | 3 | % |
+|  Accuracy at 1 µs | 0.8 | % |
+|  Accuracy at 10 µs | 0.1 | % |
+|  Accuracy at 20 µs | 3 | % |
+|  Resolution at 1 µs | 1 | nS |
+|  Resolution at 10 µs | 2 | nS |
+|  Excitation Frequency | 100 | Hz |
+|  Sampling Rate | 30 | SPS |
+
+**SKIN AND AMBIENT TEMPERATURE**
+<p align="justify">
+The skin temperature measurement is based on a thermistor (NTCG104EF104FTDSX). The thermistor used in the skin temperature measurement is thermally coupled to the bottom of the watch. This thermistor is connected to one of the analog inputs of the ADPD4100 and its performance is heavily dependent on the mechanical connection that is made to the body. Being said that this version of watch has a poor heat conduction between the thermistor and watch body which results is larger inaccuracy in the temperature data then theoretical value of 0.2⁰C. To overcome this shortcoming user is allowed to configure a temperature correction factor using Analog WaveTool depending on the temperature deviation seen in their device. The procedure to configure the correction factor is explained in detail in the getting started guide. </p>
+
+_Table 8. Electrical Specifications of the Signal Chain That Measures Skin Temperature_
+
+|  Specification | Value (Type) |
+|---|---|
+|  Temperature Range | −30°C to +50°C |
+|  Resolution at 25°C | TBD |
