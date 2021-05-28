@@ -40,7 +40,7 @@ Before using the VSM Watch, proper preparations must be made. Ensure the battery
 This device design is being provided as-is without any express or implied representations or warranties of any kind and the use of this device shall impose no legal obligation on Analog Devices, Inc., and its subsidiaries, employees, directors, officers, servants, and agents. In addition, it is understood and agreed to that the device is not authorized for use in safety critical healthcare applications (such as life support) in which malfunction or failure of a product can be expected to result in personal injury or death. This device must not be used for diagnostic purposes. It must not be used with a defibrillator or other equipment that produces high voltages in excess of the supply rails on the evaluation board.
 This device is provided for evaluation and development purposes only. It is not intended for use as, or as part of, an end product. Any use of the device in such applications is at your own risk and you shall fully indemnify Analog Devices, its subsidiaries, employees, directors, officers, servants and agents for all liability and expenses arising from such unauthorized usage. You are solely responsible for compliance with all legal and regulatory requirements connected to such use.
 
-</p>
+
 
 ### TABLE OF CONTENTS
 
