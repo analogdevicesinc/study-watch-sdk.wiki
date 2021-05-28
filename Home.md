@@ -296,6 +296,8 @@ All Use Cases are designed to allow for automatic logging to the onboard NAND Fl
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure11.NandFlashloggingindicatorwithmemoryusedinpercent.png) </p>
 _Figure 11. Nand Flash logging indicator with memory used in percent_</p>
 
+&nbsp;</p>
+
 _Table 10. Default ADPD4100 Configuration for each Use Case:_
 
 |  Use Case | Sampling Rate | TIA Gain | CH1/CH2 | Pulse width | Slot/Wavelength | Number of Pulses |
@@ -319,6 +321,7 @@ _Table 11. Default ADXL362 configuration for each Use Case:_
 _Table 12. Default AD5940 Configuration for each Use Case:_
 
 |  Use Case | Sampling Rate | TIA Gain |
+|---|---|---|
 |  PPG – High Performance (1 LED) | NA | - |
 |  ECG – High Performance | 1000 SPS | - |
 |  PPG + Impedance (1 LED) | 30 SPS | - |
@@ -328,8 +331,48 @@ _Table 12. Default AD5940 Configuration for each Use Case:_
 _Table 13. Default AD8233 Configuration for each Use Case:_
 
 |  Use Case | AC/DC coupling | FR mode | Gain |
+|---|---|---|---|
 |  PPG – High Performance (1 LED) | NA | NA | NA |
 |  ECG – High Performance | DC Coupling | On | 150k |
 |  PPG + Impedance (1 LED) | NA | NA | NA |
 |  PPG + ECG (1 LED) | DC Coupling | On | 150k |
 |  PPG – All LEDs | NA | NA | NA |
+
+### 4. EMBEDDED ALGORITHMS FOR EVALUATION
+
+
+A pedometer algorithm takes raw data from the 3-axis accelerometer and outputs the steps taken.
+
+**AUTOMATIC GAIN CONTROL**
+<p align="justify">
+The digitized output of the ADPD4100 is fed to this algorithm to ensure that the LED current and AFE gain is configured appropriately to maximize the usefulness of the Optical Signal. The default target is 70% of the allowable range for each LED (independently determined). This Gain Control is not optimized to achieve an ideal performance versus power. Further improvements can be made based on the end application’s requirements to achieve a better battery life.
+
+**HEART RATE MONITORING**
+<p align="justify">
+This algorithm measures heart rate using PPG/ADPD signal while removing the motion-based interference. It operates on a single channel PPG/ADPD signal, together with 3-axis accelerometer data to produce the heart rate. The algorithm is provided as a pre-built Cortex-M4 library along with header file. It is designed to work with PPG and accelerometer data at 50Hz.
+
+**SIGNAL QUALITY INDEX**
+<p align="justify">
+PPG signals collected via wearable devices are prone to noise sources and other artefacts that negatively impact the measurement accuracy of the sensor. The Signal Quality Index (SQI) algorithm gives a score (index) for each time window/segment of PPG data to determine if it is of a sufficiently high quality to be useful for other vital sign extraction or clinical diagnostic algorithms estimate of the heart rate. The SQI feature is supported for PPG signal frequencies ranging from 25-100Hz. The SQI score is a floating-point value between 0(poor signal quality) and 1(excellent quality). The Wavetool has option to display the SQI in all use-case views. The SQI can be calculated on any of the Green, Red, IR or Blue LEDs present on watch.
+
+**ECG HEART RATE MONITORING**
+<p align="justify">
+This algorithm measures heart rate from the ECG signal by detecting the QRS peak of the ECG signal. The algorithm is provided as a pre-built Cortex-M4 library along with header file. It is designed to work with ECG signal with ODR up to 200Hz.
+
+### 5. BATTERY LIFE AND MEMORY FOOTPRINT
+
+**BATTERY LIFE**
+<p align="justify">
+The battery life is determined by the type and number of sensors enabled, the sampling rate configured and is also dependent on other configuration details such as the LED current in the photoplethysmography measurements.
+
+_Table 10. System Battery Life for Several Use Cases_
+
+|  Use Case | Memory | Live BLE | Battery Life (Hours) |
+|---|---|---|---|
+|  Shipment Mode | No | No | 30000+ |
+|  Hibernate | No | No | 1000+ |
+|  PPG – High Performance | Yes | Yes | 14 |
+|  ECG – High Performance | Yes | Yes | 40 |
+|  PPG + Impedance | Yes | Yes | 50 |
+|  PPG + ECG | Yes | Yes | 40 |
+|  PPG – All LEDs | Yes | Yes | 20 |
