@@ -120,6 +120,13 @@ The watch is IP68 rated. Despite this rating, please exercise caution if showeri
 
 The VSM Watch platform leverages an off-the-shelf Nordic BLE dongle for communicating wirelessly with a PC. The nRF52840 is available for purchase separately through multiple online vendors. Custom FW for this dongle can be found at [https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle.](https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle.)
 </p>
-
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure10.BLEUSBPCDongle(nRF52840).jpg) </p>
 _Figure 10. BLE USB PC Dongle (nRF52840)_</p>
+
+**BUTTONS**
+
+Two buttons are found on the side of the watch. An explanation of their uses is found in the tables below.</p>
+_Table 1. Button Descriptions_
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Table1ButtonDescriptions.PNG) </p>
+
+_Table 2. Button Usage in Watch App_
