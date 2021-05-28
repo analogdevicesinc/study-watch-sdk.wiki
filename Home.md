@@ -44,7 +44,7 @@ This device is provided for evaluation and development purposes only. It is not 
 
 ### TABLE OF CONTENTS
 
-### EVALUATION PLATFORM OVERVIEW
+### 1. EVALUATION PLATFORM OVERVIEW
 
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure1.OverviewofADIVSMWatchPlatform.png) </p>
 _Figure 1. Overview of ADI VSM Watch Platform_</p>
@@ -160,14 +160,37 @@ _Table 3. Button Usage in Bootloader_
 
 For information on the VSM Watch Software, please refer to the VSM Watch Software User Guide.
 
-### VITAL SIGNS MONITORED
+### 2. VITAL SIGNS MONITORED
 
 <p align="justify">
 To minimize the power line interference (50 Hz/60 Hz) and improve the quality of the output signal, it is recommended to use the BLE link.
 
-**PHOTOPLETHYSMOGRAPHY (PPG)—ADPD4100**
+**PHOTOPLETHYSMOGRAPHY (PPG)—[ADPD4100](https://www.analog.com/en/products/adpd4100.html)** </p>
 The ADPD4100 operates as a complete multimodal sensor front end, stimulating up to eight LEDs (four on the VSM Watch) and measuring the return signal on up to eight separate current inputs. Twelve time slots are available, enabling 12 separate measurements per sampling period.
 The data output and functional configuration utilize an I2C
 interface on the ADPD4001 or a serial port interface (SPI) on the ADPD4000. The control circuitry includes flexible LED signaling and synchronous detection. The devices use a 1.8 V analog core and 1.8 V/3.3 V compatible digital input/output (I/O).
 Refer to the ADPD4100 product page and data sheet for further details.
-Details regarding the hardware implementation are found in Table 3 and Table 4.
+Details regarding the hardware implementation are found in Table 3 and Table 4.</P>
+
+_Table 3. Electrical Connections to the ADPD4100 Inputs_
+|  Input Pin | Description |
+|---|---|
+|  IN-1 | VEMD8080 Photodiode 1 |
+|  IN-2 | VEMD8080 Photodiode 2 |
+|  IN-3 | Temp Sensor |
+|  IN-4 | Temp Sensor |
+|  IN-5 | ECG / Bio-Z |
+|  IN-6 | ECG / Bio-Z |
+|  IN-7 | ECG / Bio-Z |
+|  IN-8 | ECG / Bio-Z |
+
+_Table 4. Electrical Connections to the ADPD4100 LED Current Sinks_
+
+|  Current Sink | Color | Wavelength | No. of LEDs |
+|---|---|---|---|
+|  LED1A | Green | 530 nm | 1 |
+|  LED2A | Infrared | 850 nm | 1 |
+|  LED3A | Red | 660 nm | 1 |
+|  LED4A | Blue | 470 nm | 1 |
+
+For more details on how to configure various slots of ADPD4100 and other configuration information check ADPD4100 datasheet from below link [https://www.analog.com/media/en/technical-documentation/data-sheets/adpd4100-4101.pdf](https://www.analog.com/media/en/technical-documentation/data-sheets/adpd4100-4101.pdf)
