@@ -300,8 +300,8 @@ _Figure 11. Nand Flash logging indicator with memory used in percent_</p>
 
 _Table 10. Default ADPD4100 Configuration for each Use Case:_
 
-|  Use Case | Sampling Rate | TIA Gain | CH1/CH2 | Pulse width | Slot/Wavelength | Number of Pulses |
-|---|---|---|---|---|---|---|
+|  Use Case | Sampling Rate | TIA Gain CH1/CH2 | Pulse width | Slot/Wavelength | Number of Pulses |
+|---|---|---|---|---|---|
 |  PPG – High Performance (1 LED) | 500 SPS | 50/50 | 2 | F/530 | 64 |
 |  ECG – High Performance | 50 SPS | 50/50 | 2 | F/530 | 64 |
 |  PPG + Impedance (1 LED) | 100 SPS | 50/50 | 2 | F/530 | 64 |
@@ -376,3 +376,22 @@ _Table 10. System Battery Life for Several Use Cases_
 |  PPG + Impedance | Yes | Yes | 50 |
 |  PPG + ECG | Yes | Yes | 40 |
 |  PPG – All LEDs | Yes | Yes | 20 |
+
+The VSM watch is powered by a rechargeable 200 mAh battery.
+<p align="justify">
+Note: All the default use cases are designed to maximize the performance. By modifying various parameters of the AFEs one can achieve longer battery duration. For instance, in ADPD4100, the default gain in AGC algorithm is set to 25K, to get best PPG performance with various skin tones. Setting the gain to 100k/200k and lowering current value will result in significant improvement in battery duration for continuous usage.
+
+**MEMORY FOOTPRINT**
+
+The watch hosts a 512 MB memory.
+The actual capacity of the memory is determined by the type and number of sensors enabled and the sampling rate configured.
+
+Table 10. Memory Capacity (in Hours) for Different Use Cases
+
+|  Vital Signs | Memory Capacity (Hours) |
+|---|---|
+|  PPG – High Performance | 18 |
+|  ECG – High Performance | 22 |
+|  PPG + Impedance | 63 |
+|  PPG + ECG | 43 |
+|  PPG – All LEDs | 23 |
