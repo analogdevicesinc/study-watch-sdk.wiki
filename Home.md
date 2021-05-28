@@ -96,13 +96,30 @@ The evaluation platform kit contains the following items:
 * A USB Type A to micro-USB cable
 * Firmware Debug Board
 
-![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure9.BoxContents.png)
-_Figure 9. Box Contents_
-</p>
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure9.BoxContents.png)</p>
+_Figure 9. Box Contents_</p>
 
+<p align="justify">
 The USB cable is used for the following purposes:
 
 1. Recharge the battery via the charging cradle (connecting the watch to a PC or wall adaptor)
 2. Upgrade the platform firmware (using the software tools provided and as explained in the Firmware Upgrade section)
 3. Download data stored in the internal flash memory for offline data analyses or other purposes. Only use the watch with the USB cable provided.
 Only use the watch with the USB cable provided.
+
+**POWERING UP THE SYSTEM FOR THE FIRST TIME**
+
+The VSM Watch is shipped from the factory in an ultra-low-power shipment mode. To exit this power mode, place the watch into the cradle with connected USB cable providing power.
+Before using the watch for the first time, fully charge the battery by connecting the VSM Watch to a PC or wall adaptor using the USB cable provided. A firmware upgrade may be required. Details can be found in the Firmware Upgrade section.
+
+**WATER RESISTANCE**
+
+The watch is IP68 rated. Despite this rating, please exercise caution if showering, swimming, or doing any other activity with the VSM Watch that exposes it directly to moisture.
+
+**BLUETOOTH USB PC DONGLE (NRF52840)**
+
+The VSM Watch platform leverages an off-the-shelf Nordic BLE dongle for communicating wirelessly with a PC. The nRF52840 is available for purchase separately through multiple online vendors. Custom FW for this dongle can be found at [https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle.](https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle.)
+</p>
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure10.BLEUSBPCDongle(nRF52840).jpg) </p>
+_Figure 10. BLE USB PC Dongle (nRF52840)_</p>
