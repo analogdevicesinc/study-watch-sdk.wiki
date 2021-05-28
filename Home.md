@@ -130,3 +130,21 @@ _Table 1. Button Descriptions_
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Table1ButtonDescriptions.PNG) </p>
 
 _Table 2. Button Usage in Watch App_
+|  Button Combination | Button Action | Button Press Timings (sec) |
+|---|---|---|
+|  Action button Short press | select current page action | 0.05 |
+|  Action button Short press | navigate to next page | 0.05 |
+|  Action button Long press | back to previous page action | 3 |
+|  Navigate button Long press | call soft reset of watch app | 3 |
+|  Action + Navigate button Long press | enter Bootloader | 3 |
+|  Navigate button Long press when Watch is powered down | Watch wakes up | 1 |
+</p>
+_Table 3. Button Usage in Bootloader_
+|  Button Combination | Button Actions | Button Press Timings (sec) |
+|---|---|---|
+|  Action button Short press | No action | - |
+|  Navigate button Short press | No action | - |
+|  Action button Long press | No action | - |
+|  Navigate button Long press | Enter Watch app | 7 |
+|  Action + Navigate button Long press | Enter Watch app | 7 |
+|  Action button Short press | No action | - |
