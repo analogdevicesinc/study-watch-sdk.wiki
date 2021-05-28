@@ -41,3 +41,10 @@ This device design is being provided as-is without any express or implied repres
 This device is provided for evaluation and development purposes only. It is not intended for use as, or as part of, an end product. Any use of the device in such applications is at your own risk and you shall fully indemnify Analog Devices, its subsidiaries, employees, directors, officers, servants and agents for all liability and expenses arising from such unauthorized usage. You are solely responsible for compliance with all legal and regulatory requirements connected to such use.
 
 </p>
+
+### TABLE OF CONTENTS
+
+### EVALUATION PLATFORM OVERVIEW
+
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure1.OverviewofADIVSMWatchPlatform.png) 
+_Figure 1. Overview of ADI VSM Watch Platform_
