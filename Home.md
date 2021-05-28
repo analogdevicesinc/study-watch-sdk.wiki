@@ -46,5 +46,5 @@ This device is provided for evaluation and development purposes only. It is not 
 
 ### EVALUATION PLATFORM OVERVIEW
 
-![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure1.OverviewofADIVSMWatchPlatform.png) 
+![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/Figure1.OverviewofADIVSMWatchPlatform.png) </br>
 _Figure 1. Overview of ADI VSM Watch Platform_
