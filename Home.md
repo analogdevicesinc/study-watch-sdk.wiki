@@ -155,3 +155,19 @@ _Table 3. Button Usage in Bootloader_
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/DI1.Power_On_updated.png) </p>
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/DI1.Restart_updated.png) </p>
 ![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/DI1.Setting_updated.png) </p>
+
+**SOFTWARE TOOLS**
+
+For information on the VSM Watch Software, please refer to the VSM Watch Software User Guide.
+
+### VITAL SIGNS MONITORED
+
+<p align="justify">
+To minimize the power line interference (50 Hz/60 Hz) and improve the quality of the output signal, it is recommended to use the BLE link.
+
+**PHOTOPLETHYSMOGRAPHY (PPG)—ADPD4100**
+The ADPD4100 operates as a complete multimodal sensor front end, stimulating up to eight LEDs (four on the VSM Watch) and measuring the return signal on up to eight separate current inputs. Twelve time slots are available, enabling 12 separate measurements per sampling period.
+The data output and functional configuration utilize an I2C
+interface on the ADPD4001 or a serial port interface (SPI) on the ADPD4000. The control circuitry includes flexible LED signaling and synchronous detection. The devices use a 1.8 V analog core and 1.8 V/3.3 V compatible digital input/output (I/O).
+Refer to the ADPD4100 product page and data sheet for further details.
+Details regarding the hardware implementation are found in Table 3 and Table 4.
