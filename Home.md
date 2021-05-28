@@ -152,10 +152,15 @@ _Table 3. Button Usage in Bootloader_
 
 **DISPLAY INDICATORS**
 
-![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/DI1.HomeScreen.png) </p>
-![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/DI1.Power_On_updated.png) </p>
-![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/DI1.Restart_updated.png) </p>
-![](https://github.com/analogdevicesinc/study-watch-sdk/blob/main/Wiki/Images/DI1.Setting_updated.png) </p>
+![](https://github.com/ArrowElectronics/Vital-Signs-Monitoring/raw/main/Wiki/Images/W1StartingUp.png) </p>
+![](https://github.com/ArrowElectronics/Vital-Signs-Monitoring/raw/main/Wiki/Images/W2RestartfromAnyPage.png) </p>
+![](https://github.com/ArrowElectronics/Vital-Signs-Monitoring/raw/main/Wiki/Images/W3FirmwareUpgrade.png) </p>
+![](https://github.com/ArrowElectronics/Vital-Signs-Monitoring/raw/main/Wiki/Images/W3MainPageInterface.png) </p>
+![](https://github.com/ArrowElectronics/Vital-Signs-Monitoring/raw/main/Wiki/Images/W4HeartRatePage.png) </p>
+![](https://github.com/ArrowElectronics/Vital-Signs-Monitoring/raw/main/Wiki/Images/W5WaveformPage.png) </p>
+![](https://github.com/ArrowElectronics/Vital-Signs-Monitoring/raw/main/Wiki/Images/W6LowTouchPage.png) </p>
+![](https://github.com/ArrowElectronics/Vital-Signs-Monitoring/raw/main/Wiki/Images/W7SettingsPage.png) </p>
+![](https://github.com/ArrowElectronics/Vital-Signs-Monitoring/raw/main/Wiki/Images/W3AboutPage.png) </p>
 
 **SOFTWARE TOOLS**
 
